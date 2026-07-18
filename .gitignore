@@ -1,1 +1,19 @@
+# IntelliJ
 .idea/
+
+# Maven build files
+target/
+
+# Java
+*.class
+*.jar
+*.war
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
