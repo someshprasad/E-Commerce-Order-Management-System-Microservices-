@@ -2,9 +2,6 @@
 With the help of this repository you can run microservices using Spring Boot, Spring Cloud, Spring OAuth 2 and Netflix OSS framework.
 
 
-## <a name="contributors"></a>Contributors
-
-* [Sachin Sachdeva](https://www.linkedin.com/in/sachin-sachdeva-70896120/)
 
 ## <a name="application-architecture"></a>Application Compo
 
